@@ -1,3 +1,7 @@
 # Introduccion
 
-Aplicación que consiste en un gestor de bases de datos de tipo ejército (Estructura de las bases de datos junto al proyecto), con soporte multiusuario para Mysql y PostgreSQL
+Aplicación que consiste en un gestor de bases de datos de tipo ejercito (Estructura de las bases de datos junto al proyecto), con soporte multiusuario para Mysql y PostgreSQL hecho en java 1.8 con Intellij Idea. Permite la conexión, consulta y modificación de la base de datos ejercito. Hecho sobre este tema para una práctica del modulo superior de D.A.M. del Colegio Montessori, Zaragoza, para la clase de acceso a datos.
+
+### Indice
+
+* Requisitos
