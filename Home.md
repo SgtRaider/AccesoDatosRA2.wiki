@@ -4,4 +4,6 @@ Aplicación que consiste en un gestor de bases de datos de tipo ejercito (Estruc
 
 ### Indice
 
-* Requisitos
+* [Requisitos](https://github.com/SgtRaider/AccesoDatosRA2/wiki/Requisitos)
+* [Manual de usuario](https://github.com/SgtRaider/AccesoDatosRA2/wiki/Manual-de-usuario)
+* [Releases](https://github.com/SgtRaider/AccesoDatosRA2/releases)
